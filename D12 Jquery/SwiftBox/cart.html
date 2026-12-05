@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="az">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cart - SwiftBox</title>
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header class="header">
+    <div class="container header-inner">
+
+      <a href="index.html" class="logo">
+        <i class="fa-solid fa-box-open"></i>
+        SwiftBox
+      </a>
+
+      <div class="search">
+        <input type="text" placeholder="Search for anything">
+        <button class="search-btn">
+          <i class="fa-solid fa-magnifying-glass"></i>
+        </button>
+      </div>
+
+      <div class="header-links">
+        <a href="index.html">Back to homepage</a>
+        <a href="cart.html" class="icon-link cart-link">
+          <i class="fa-solid fa-cart-shopping"></i>
+          <span class="cart-count" id="cart-count">0</span>
+        </a>
+      </div>
+
+    </div>
+  </header>
+
+
+  <!-- ===== BASLIQ ===== -->
+  <section class="container page-title">
+    <h1>Your cart</h1>
+  </section>
+
+
+  <!-- ===== SEBET ===== -->
+  <section class="container cart-page">
+
+    <!-- Sol: mehsullar -->
+    <div class="cart-list" id="cart-list"></div>
+
+    <!-- Sag: cemi -->
+    <div class="cart-summary" id="cart-summary">
+      <h2>Order summary</h2>
+
+      <div class="summary-row">
+        <span>Items</span>
+        <span id="item-count">0</span>
+      </div>
+
+      <div class="summary-row total-row">
+        <span>Total</span>
+        <span id="total-price">$0.00</span>
+      </div>
+
+      <button class="clear-btn" onclick="clearCart()">Clear cart</button>
+    </div>
+
+    <!-- Sebet bosdursa bu gorunur -->
+    <div class="empty-message" id="cart-empty">
+      <i class="fa-solid fa-cart-shopping"></i>
+      <h3>Your cart is empty</h3>
+      <p>Add some products from the homepage.</p>
+      <a href="index.html" class="orange-btn">Back to homepage</a>
+    </div>
+
+  </section>
+
+
+  <script src="products.js"></script>
+  <script src="auth.js"></script>
+  <script src="cart.js"></script>
+</body>
+</html>

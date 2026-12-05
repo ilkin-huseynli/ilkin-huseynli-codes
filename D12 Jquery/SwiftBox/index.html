@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SwiftBox</title>
+
+  <!-- FontAwesome ikonlari -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <!-- Bizim CSS faylimiz -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header class="header">
+    <div class="container header-inner">
+
+      <a href="index.html" class="logo">
+        <i class="fa-solid fa-box-open"></i>
+        SwiftBox
+      </a>
+
+      <a href="#" class="categories">
+        <i class="fa-solid fa-bars"></i>
+        Categories
+      </a>
+
+      <div class="search">
+        <input type="text" id="search-input" placeholder="Search for anything">
+        <button class="search-btn">
+          <i class="fa-solid fa-magnifying-glass"></i>
+        </button>
+      </div>
+
+      <div class="header-links">
+
+        <!-- Giris / cixis duymeleri -->
+        <a href="#" id="auth-btn" onclick="openAuthModal(''); return false;">
+          <i class="fa-solid fa-user"></i> Sign in
+        </a>
+        <a href="#" id="logout-btn" onclick="logout(); return false;">
+          Sign out
+        </a>
+
+        <!-- Yalniz admin gorur (admin-only sinfi) -->
+        <a href="add-product.html" class="admin-only">
+          <i class="fa-solid fa-plus"></i> Add product
+        </a>
+        <a href="manage-products.html" class="admin-only">
+          <i class="fa-solid fa-sliders"></i> Manage products
+        </a>
+
+        <!-- Sevimliler -->
+        <a href="favorites.html" class="icon-link cart-link">
+          <i class="fa-solid fa-heart"></i>
+          <span class="cart-count" id="fav-count">0</span>
+        </a>
+
+        <!-- Sebet -->
+        <a href="cart.html" class="icon-link cart-link">
+          <i class="fa-solid fa-cart-shopping"></i>
+          <span class="cart-count" id="cart-count">0</span>
+        </a>
+
+      </div>
+
+    </div>
+  </header>
+
+
+  <!-- ===== HERO ===== -->
+  <section class="container hero">
+
+    <div class="promo">
+      <div class="promo-text">
+        <h1>Small shops, big savings: up to 60% off</h1>
+        <a href="#" class="white-btn">Shop the deals</a>
+        <p>Offer at sellers' discretion. See shops for details.</p>
+      </div>
+
+      <div class="promo-tiles">
+        <div class="tile tile-1"><i class="fa-solid fa-gift"></i></div>
+        <div class="tile tile-2"><i class="fa-solid fa-socks"></i></div>
+        <div class="tile tile-3"><i class="fa-solid fa-candy-cane"></i></div>
+        <div class="tile tile-4"><i class="fa-solid fa-tree"></i></div>
+      </div>
+    </div>
+
+    <a href="#" class="crafts">
+      <i class="fa-solid fa-house-chimney crafts-icon"></i>
+      <div class="crafts-text">
+        <h2>Holiday crafts on sale</h2>
+        <p>Shop now</p>
+      </div>
+    </a>
+
+  </section>
+
+
+  <!-- ===== PRODUCTS ===== -->
+  <section class="container gifts">
+
+    <div class="gifts-top">
+      <h2>Popular products</h2>
+      <a href="add-product.html" class="outline-btn admin-only">Add product</a>
+    </div>
+
+    <!-- Mehsul kartlari bura JS ile gelecek -->
+    <div class="products-grid" id="products-grid"></div>
+
+    <!-- Hec ne elave olunmayibsa bu gorunecek -->
+    <div class="empty-message" id="empty-message">
+      <i class="fa-solid fa-box-open"></i>
+      <h3>No products yet</h3>
+      <p>Products added by the admin will appear here.</p>
+      <a href="add-product.html" class="orange-btn admin-only">Add product</a>
+    </div>
+
+    <!-- Axtarisda hec ne tapilmayibsa bu gorunecek -->
+    <div class="empty-message" id="no-results">
+      <i class="fa-solid fa-magnifying-glass"></i>
+      <h3>No products found</h3>
+      <p>Try a different word.</p>
+    </div>
+
+  </section>
+
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+
+    <div class="container footer-top">
+
+      <div class="footer-column">
+        <h3>Shop</h3>
+        <a href="#">Gift cards</a>
+        <a href="#">Deals</a>
+        <a href="#">Holiday crafts</a>
+        <a href="#">Gifts by interest</a>
+      </div>
+
+      <div class="footer-column">
+        <h3>Sell</h3>
+        <a href="#">Sell on SwiftBox</a>
+        <a href="#">Seller handbook</a>
+        <a href="#">Seller forums</a>
+      </div>
+
+      <div class="footer-column">
+        <h3>About</h3>
+        <a href="#">About SwiftBox</a>
+        <a href="#">Careers</a>
+        <a href="#">Press</a>
+        <a href="#">Policies</a>
+      </div>
+
+      <div class="footer-column">
+        <h3>Help</h3>
+        <a href="#">Help center</a>
+        <a href="#">Privacy settings</a>
+        <a href="#">Contact us</a>
+      </div>
+
+      <div class="footer-column">
+        <h3>Follow us</h3>
+        <div class="social">
+          <a href="#"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#"><i class="fa-brands fa-pinterest-p"></i></a>
+          <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <a href="index.html" class="footer-logo">
+          <i class="fa-solid fa-box-open"></i>
+          SwiftBox
+        </a>
+        <p>© 2026 SwiftBox, Inc. All rights reserved.</p>
+        <div class="footer-bottom-links">
+          <a href="#">Terms of Use</a>
+          <a href="#">Privacy</a>
+          <a href="#">Cookies</a>
+        </div>
+      </div>
+    </div>
+
+  </footer>
+
+
+  <!-- JS fayllari: bu siranin dəyişməsin -->
+  <script src="products.js"></script>
+  <script src="auth.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

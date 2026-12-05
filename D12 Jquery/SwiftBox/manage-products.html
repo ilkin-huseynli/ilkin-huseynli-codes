@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="az">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Manage products - SwiftBox</title>
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header class="header">
+    <div class="container header-inner">
+
+      <a href="index.html" class="logo">
+        <i class="fa-solid fa-box-open"></i>
+        SwiftBox
+      </a>
+
+      <div class="search">
+        <input type="text" placeholder="Search for anything">
+        <button class="search-btn">
+          <i class="fa-solid fa-magnifying-glass"></i>
+        </button>
+      </div>
+
+      <div class="header-links">
+        <a href="index.html">Back to homepage</a>
+        <a href="add-product.html">
+          <i class="fa-solid fa-plus"></i> Add product
+        </a>
+        <a href="cart.html" class="icon-link cart-link">
+          <i class="fa-solid fa-cart-shopping"></i>
+          <span class="cart-count" id="cart-count">0</span>
+        </a>
+      </div>
+
+    </div>
+  </header>
+
+
+  <!-- ===== BASLIQ ===== -->
+  <section class="container page-title">
+    <h1>Manage products</h1>
+    <p>Change the name or price and click Save. Delete removes a product from your homepage.</p>
+  </section>
+
+
+  <!-- ===== MEHSUL SIYAHISI (JS ile gelir) ===== -->
+  <section class="container manage-list">
+    <div id="manage-list"></div>
+
+    <!-- Hec bir mehsul yoxdursa bu gorunur -->
+    <div class="empty-message" id="manage-empty">
+      <i class="fa-solid fa-box-open"></i>
+      <h3>No products to manage</h3>
+      <p>Your homepage has no products yet.</p>
+      <a href="add-product.html" class="orange-btn">Add product</a>
+    </div>
+  </section>
+
+
+  <script src="products.js"></script>
+  <script src="auth.js"></script>
+  <script src="manage-products.js"></script>
+</body>
+</html>

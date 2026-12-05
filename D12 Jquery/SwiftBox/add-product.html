@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="az">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Add product - SwiftBox</title>
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header class="header">
+    <div class="container header-inner">
+
+      <a href="index.html" class="logo">
+        <i class="fa-solid fa-box-open"></i>
+        SwiftBox
+      </a>
+
+      <div class="search">
+        <input type="text" placeholder="Search for anything">
+        <button class="search-btn">
+          <i class="fa-solid fa-magnifying-glass"></i>
+        </button>
+      </div>
+
+      <div class="header-links">
+        <a href="index.html">Back to homepage</a>
+        <a href="#" class="icon-link"><i class="fa-solid fa-heart"></i></a>
+        <a href="cart.html" class="icon-link cart-link">
+        <i class="fa-solid fa-cart-shopping"></i>
+        <span class="cart-count" id="cart-count">0</span>
+        </a>
+      </div>
+
+    </div>
+  </header>
+
+
+  <!-- ===== BASLIQ ===== -->
+  <section class="container page-title">
+    <h1>Add products to your homepage</h1>
+    <p>Click a button to add a product. Click again to remove it.</p>
+  </section>
+
+
+  <!-- ===== BUTUN MEHSULLAR (JS ile gelir) ===== -->
+  <section class="container catalog">
+    <div class="products-grid" id="catalog"></div>
+  </section>
+
+  <footer class="footer">
+
+    <div class="container footer-top">
+
+      <div class="footer-column">
+        <h3>Shop</h3>
+        <a href="#">Gift cards</a>
+        <a href="#">Deals</a>
+        <a href="#">Holiday crafts</a>
+        <a href="#">Gifts by interest</a>
+      </div>
+
+      <div class="footer-column">
+        <h3>Sell</h3>
+        <a href="#">Sell on SwiftBox</a>
+        <a href="#">Seller handbook</a>
+        <a href="#">Seller forums</a>
+      </div>
+
+      <div class="footer-column">
+        <h3>About</h3>
+        <a href="#">About SwiftBox</a>
+        <a href="#">Careers</a>
+        <a href="#">Press</a>
+        <a href="#">Policies</a>
+      </div>
+
+      <div class="footer-column">
+        <h3>Help</h3>
+        <a href="#">Help center</a>
+        <a href="#">Privacy settings</a>
+        <a href="#">Contact us</a>
+      </div>
+
+      <div class="footer-column">
+        <h3>Follow us</h3>
+        <div class="social">
+          <a href="#"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#"><i class="fa-brands fa-pinterest-p"></i></a>
+          <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <a href="index.html" class="footer-logo">
+          <i class="fa-solid fa-box-open"></i>
+          SwiftBox
+        </a>
+        <p>© 2026 SwiftBox, Inc. All rights reserved.</p>
+        <div class="footer-bottom-links">
+          <a href="#">Terms of Use</a>
+          <a href="#">Privacy</a>
+          <a href="#">Cookies</a>
+        </div>
+      </div>
+    </div>
+
+  </footer>
+
+
+  <!-- JS fayllari: products.js MUTLEQ birinci olmalidir -->
+  <script src="products.js"></script>
+  <script src="auth.js"></script>
+  <script src="add-product.js"></script>
+</body>
+</html>

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="az">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Favorites - SwiftBox</title>
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header class="header">
+    <div class="container header-inner">
+
+      <a href="index.html" class="logo">
+        <i class="fa-solid fa-box-open"></i>
+        SwiftBox
+      </a>
+
+      <div class="search">
+        <input type="text" placeholder="Search for anything">
+        <button class="search-btn">
+          <i class="fa-solid fa-magnifying-glass"></i>
+        </button>
+      </div>
+
+      <div class="header-links">
+        <a href="index.html">Back to homepage</a>
+        <a href="favorites.html" class="icon-link cart-link">
+          <i class="fa-solid fa-heart"></i>
+          <span class="cart-count" id="fav-count">0</span>
+        </a>
+        <a href="cart.html" class="icon-link cart-link">
+          <i class="fa-solid fa-cart-shopping"></i>
+          <span class="cart-count" id="cart-count">0</span>
+        </a>
+      </div>
+
+    </div>
+  </header>
+
+
+  <!-- ===== BASLIQ ===== -->
+  <section class="container page-title">
+    <h1>Your favorites</h1>
+    <p>Click the heart or Remove to take a product out of your favorites.</p>
+  </section>
+
+
+  <!-- ===== SEVIMLILER ===== -->
+  <section class="container catalog">
+
+    <!-- Kartlar bura JS ile gelecek -->
+    <div class="products-grid" id="fav-list"></div>
+
+    <!-- Hec ne yoxdursa bu gorunur -->
+    <div class="empty-message" id="fav-empty">
+      <i class="fa-regular fa-heart"></i>
+      <h3>No favorites yet</h3>
+      <p>Click the heart on a product to save it here.</p>
+      <a href="index.html" class="orange-btn">Back to homepage</a>
+    </div>
+
+  </section>
+
+
+  <script src="products.js"></script>
+  <script src="auth.js"></script>
+  <script src="favorites.js"></script>
+</body>
+</html>
