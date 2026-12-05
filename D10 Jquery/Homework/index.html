@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kiçik Mağaza</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>Kiçik Mağaza</h1>
+  <span>Səbət: <strong id="cart-count">0</strong> məhsul</span>
+</header>
+
+<div class="container">
+
+  <!-- 1. MƏHSULLAR -->
+  <h2>Məhsullar</h2>
+  <div class="products">
+    <div class="product">
+      <div class="emoji">☕</div>
+      <h3>Qəhvə</h3>
+      <p class="price">4.50 ₼</p>
+      <button onclick="addToCart('Qəhvə', 4.5)">Səbətə at</button>
+    </div>
+    <div class="product">
+      <div class="emoji">🍰</div>
+      <h3>Tort dilimi</h3>
+      <p class="price">6.00 ₼</p>
+      <button onclick="addToCart('Tort dilimi', 6)">Səbətə at</button>
+    </div>
+    <div class="product">
+      <div class="emoji">🥐</div>
+      <h3>Kruasan</h3>
+      <p class="price">3.20 ₼</p>
+      <button onclick="addToCart('Kruasan', 3.2)">Səbətə at</button>
+    </div>
+    <div class="product">
+      <div class="emoji">🧃</div>
+      <h3>Təbii şirə</h3>
+      <p class="price">3.80 ₼</p>
+      <button onclick="addToCart('Təbii şirə', 3.8)">Səbətə at</button>
+    </div>
+  </div>
+
+  <!-- 2. SƏBƏT -->
+  <h2>Səbətim</h2>
+  <div class="box">
+    <p id="empty-text" class="empty">Səbət boşdur. Yuxarıdan məhsul əlavə edin.</p>
+    <table id="cart-table" style="display:none">
+      <thead>
+        <tr><th>Məhsul</th><th>Qiymət</th><th>Say</th><th>Cəm</th><th></th></tr>
+      </thead>
+      <tbody id="cart-body"></tbody>
+    </table>
+    <p class="total">Yekun: <span id="cart-total">0.00</span> ₼</p>
+  </div>
+
+  <!-- 3. SİFARİŞ -->
+  <h2>Sifariş ver</h2>
+  <div class="box">
+    <form id="order-form">
+      <label for="name">Ad Soyad</label>
+      <input type="text" id="name" required>
+
+      <label for="phone">Telefon</label>
+      <input type="tel" id="phone" placeholder="050 123 45 67" required>
+
+      <label for="address">Ünvan</label>
+      <textarea id="address" rows="3" required></textarea>
+
+      <button type="submit">Sifarişi təsdiq et</button>
+    </form>
+    <div class="success" id="success-msg"></div>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
