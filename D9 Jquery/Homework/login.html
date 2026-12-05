@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Giriş</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="card">
+        <h2 class="login-title">Giriş ekranı</h2>
+
+        <form id="loginForm">
+            <label for="email">Emailiniz:</label>
+            <input type="email" id="email" placeholder="Emailinizi yazın">
+
+            <label for="password">Şifrəniz:</label>
+            <input type="password" id="password" placeholder="Şifrənizi yazın">
+
+            <div class="show-pass">
+                <input type="checkbox" id="showPass">
+                <label for="showPass">Şifrəni göstər</label>
+            </div>
+
+            <button type="submit" class="btn-blue">Daxil ol</button>
+        </form>
+
+        <p class="login-text">
+            Hesabın yoxdur ? Elə isə, <a href="./signUp.html">qeydiyyatdan keç</a>
+        </p>
+    </div>
+
+    <script src="./script.js"></script>
+</body>
+</html>
